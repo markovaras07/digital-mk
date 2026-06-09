@@ -1,0 +1,17 @@
+{
+  "name": "digital-mk-prediction-radar",
+  "version": "2.0.0",
+  "description": "digital.mk // Prediction Radar — predicciones de fútbol con BSD API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["futbol", "predicciones", "bsd", "sports"],
+  "author": "digital.mk",
+  "license": "UNLICENSED",
+  "dependencies": {}
+}
